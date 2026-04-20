@@ -2,10 +2,18 @@ package com.example.courseworkmobile.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
+val WeatherPrimaryLight = Color(0xFF006A60)
+val WeatherOnPrimaryLight = Color(0xFFFFFFFF)
+val WeatherSecondaryLight = Color(0xFF9A4051)
+val WeatherTertiaryLight = Color(0xFF6A5D00)
+val WeatherBackgroundLight = Color(0xFFF7FAF8)
+val WeatherSurfaceLight = Color(0xFFFFFFFF)
+val WeatherSurfaceVariantLight = Color(0xFFDCE5E1)
 
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+val WeatherPrimaryDark = Color(0xFF79D8CB)
+val WeatherOnPrimaryDark = Color(0xFF003B35)
+val WeatherSecondaryDark = Color(0xFFFFB1BE)
+val WeatherTertiaryDark = Color(0xFFD6C84B)
+val WeatherBackgroundDark = Color(0xFF111411)
+val WeatherSurfaceDark = Color(0xFF191C19)
+val WeatherSurfaceVariantDark = Color(0xFF3F4946)
